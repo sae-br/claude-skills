@@ -16,31 +16,15 @@ This skill follows a consistent 3-phase process for each page:
 The skill is client-agnostic. Strategic priorities, audience definition, and brand voice always come from the conversation context provided by the user — not from this skill.
 </objective>
 
+<quick_start>
+**Starting fresh?** → Go to intake. Collect inputs, build the Page Brief, check the project index.
+**Have a draft to evaluate?** → Go to evaluate. Run the 6-criteria scorecard, then produce output.
+**Ready to produce the document?** → Go to output. Read `make-doc.js`, populate it, run it.
+</quick_start>
+
 <process>
 <phase name="intake">
 Before doing any writing or evaluation, confirm you have all of the following. If anything is missing, ask.
-
-**Required Inputs**
-
-| Input | Description |
-|---|---|
-| **Current copy** | The existing live page copy (text, section by section) |
-| **Strategic priorities** | What the page must accomplish — audience, goals, CTAs, tone, method/positioning to convey |
-| **Target audience** | Who the ideal visitor is, their psychology, what they need to feel |
-| **Draft copy** (if exists) | Any in-progress revision to evaluate and build from; if none exists, you'll draft from scratch |
-| **Page role** | Where this page sits in the user journey — entry point, conversion page, deep-dive, etc. |
-
-**Extracting Context from the Conversation**
-
-Strategic priorities are often spread across multiple documents in the conversation. Before proceeding, synthesize:
-- Who is the primary audience? What's their psychology?
-- What is the #1 goal of this page?
-- What is the primary CTA? Secondary CTA?
-- What method, process, or positioning must be visible on this page?
-- What tone should the copy carry?
-- Are there any explicit "don'ts" — things to avoid in copy or framing?
-
-Summarize these in a brief **Page Brief** (5–10 bullets) and confirm with the user before proceeding.
 
 **Project Index Check**
 
@@ -64,6 +48,28 @@ Before proceeding, check whether a `00-project-index.md` exists in the Obsidian 
 [URL — add once created]
 Status: [Draft / In Review / Approved]
 ```
+
+**Required Inputs**
+
+| Input | Description |
+|---|---|
+| **Current copy** | The existing live page copy (text, section by section) |
+| **Strategic priorities** | What the page must accomplish — audience, goals, CTAs, tone, method/positioning to convey |
+| **Target audience** | Who the ideal visitor is, their psychology, what they need to feel |
+| **Draft copy** (if exists) | Any in-progress revision to evaluate and build from; if none exists, you'll draft from scratch |
+| **Page role** | Where this page sits in the user journey — entry point, conversion page, deep-dive, etc. |
+
+**Extracting Context from the Conversation**
+
+Strategic priorities are often spread across multiple documents in the conversation. Before proceeding, synthesize:
+- Who is the primary audience? What's their psychology?
+- What is the #1 goal of this page?
+- What is the primary CTA? Secondary CTA?
+- What method, process, or positioning must be visible on this page?
+- What tone should the copy carry?
+- Are there any explicit "don'ts" — things to avoid in copy or framing?
+
+Summarize these in a brief **Page Brief** (5–10 bullets) and confirm with the user before proceeding.
 </phase>
 
 <phase name="evaluate">
@@ -113,9 +119,8 @@ Produce both outputs as a single .docx file.
 
 **How to generate the document:**
 1. Read `~/claude-skills/refresh-web-copy/templates/make-doc.js` — this is the format source of truth
-2. Read the docx skill at the path provided in your environment for docx generation instructions
-3. Copy `make-doc.js` and replace all placeholder content with the real copy, scorecard rows, flagged decisions, and still needed items
-4. Run the populated script to generate the .docx output file
+2. Copy `make-doc.js` and replace all placeholder content with the real copy, scorecard rows, flagged decisions, and still needed items
+3. Run the populated script to generate the .docx output file
 
 The script uses these building blocks — use them exactly as shown in make-doc.js:
 - `h2()` / `h3()` — section headings
@@ -149,7 +154,6 @@ The script uses these building blocks — use them exactly as shown in make-doc.
 - Produce a single .docx file containing both New Copy and Scorecard
 - Use `~/claude-skills/refresh-web-copy/templates/make-doc.js` as the format source of truth — copy it, populate it with real content, run it
 - See `~/claude-skills/refresh-web-copy/references/orghealthteam-com/` for a completed example
-- Always read the docx skill before generating any .docx output
 </output_format>
 
 <tone_guidelines>
